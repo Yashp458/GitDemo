@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-08T10:50:17 IST" name="Default suite" finished-at="2026-03-08T10:50:17 IST" duration-ms="185">
+    <groups>
+    </groups>
+    <test started-at="2026-03-08T10:50:17 IST" name="Default test" finished-at="2026-03-08T10:50:17 IST" duration-ms="185">
+      <class name="NewStream">
+        <test-method signature="collect()[pri:0, instance:NewStream@48f2bd5b]" started-at="2026-03-08T10:50:17 IST" name="collect" finished-at="2026-03-08T10:50:17 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- collect -->
+        <test-method signature="regular()[pri:0, instance:NewStream@48f2bd5b]" started-at="2026-03-08T10:50:17 IST" name="regular" finished-at="2026-03-08T10:50:17 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- regular -->
+        <test-method signature="test2()[pri:0, instance:NewStream@48f2bd5b]" started-at="2026-03-08T10:50:17 IST" name="test2" finished-at="2026-03-08T10:50:17 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method signature="test3()[pri:0, instance:NewStream@48f2bd5b]" started-at="2026-03-08T10:50:17 IST" name="test3" finished-at="2026-03-08T10:50:17 IST" duration-ms="18" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test3 -->
+      </class> <!-- NewStream -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
